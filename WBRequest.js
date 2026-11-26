@@ -3,6 +3,7 @@ class WBRequester {
         this.state = {};
         this.state.config = { ...config };
     }
+    // ghtest
 
     getAddress( endpoint ) {
         // validate address and pre-process
